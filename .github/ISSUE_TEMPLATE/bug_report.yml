@@ -1,0 +1,145 @@
+name: 🐛 Bug report
+description: Something doesn't work the way it should? File a bug here.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug. The more specific you are, the faster we can fix it.
+
+        - Please **search [open](https://github.com/Panelica/panelica/issues) and [closed](https://github.com/Panelica/panelica/issues?q=is%3Aissue+is%3Aclosed) issues** first — your bug may already be tracked.
+        - For **questions** ("how do I…?"), use [Discussions](https://github.com/Panelica/panelica/discussions) instead.
+        - For **security vulnerabilities**, **do not** post here — see [SECURITY.md](https://github.com/Panelica/panelica/blob/main/SECURITY.md).
+
+  - type: checkboxes
+    id: prereqs
+    attributes:
+      label: Before you file
+      options:
+        - label: I searched existing issues and didn't find a duplicate.
+          required: true
+        - label: I'm running a [supported version](https://panelica.com/changelog) (within the last 60 days).
+          required: true
+        - label: This is a bug, not a question or a feature request.
+          required: true
+        - label: This is **not** a security vulnerability (those go to [SECURITY.md](https://github.com/Panelica/panelica/blob/main/SECURITY.md)).
+          required: true
+
+  - type: input
+    id: summary
+    attributes:
+      label: One-line summary
+      description: A specific title in plain English. Avoid generic phrases like "doesn't work".
+      placeholder: e.g. "SSL renewal fails with DNS-01 challenge on subdomains using Cloudflare"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: |
+        Numbered steps that anyone with a fresh Panelica install can follow.
+        Include exact menu paths, button names, or copy-pasteable commands.
+      placeholder: |
+        1. Log in as ROOT
+        2. Open Domains → Add domain → enter "example.com"
+        3. Tick "Enable SSL"
+        4. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened? Include exact error messages.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How serious is it?
+      options:
+        - "🟢 Minor — annoying but I have a workaround"
+        - "🟡 Moderate — feature partly broken, blocks specific tasks"
+        - "🟠 Major — feature broken, no workaround"
+        - "🔴 Critical — data loss / outage / security-adjacent"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - "Every time"
+        - "Sometimes (intermittent)"
+        - "Once / hard to reproduce"
+    validations:
+      required: true
+
+  - type: input
+    id: panel-version
+    attributes:
+      label: Panelica version
+      description: Find this in the panel footer or under Settings → About.
+      placeholder: e.g. "1.0.174" or "4.5.109"
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: OS / distribution
+      placeholder: e.g. "Ubuntu 24.04", "Debian 12"
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser (only if it's a UI / panel-frontend bug)
+      placeholder: e.g. "Chrome 134", "Firefox 138 on macOS 14.5"
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: Logged-in role when the bug occurred
+      options:
+        - "ROOT"
+        - "ADMIN"
+        - "RESELLER"
+        - "USER"
+        - "Not logged in"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: |
+        Useful sources:
+        - `/opt/panelica/var/logs/backend/backend.log`
+        - `/opt/panelica/var/logs/nginx/`
+        - Browser DevTools console / network tab
+        Paste only the relevant excerpt. **Redact passwords, tokens, licence keys, and customer data.**
+      render: shell
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, screen recordings, related issues, theories, hardware quirks — anything that helps.
