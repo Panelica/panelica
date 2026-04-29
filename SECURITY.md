@@ -6,9 +6,9 @@ We take security seriously. Panelica protects production infrastructure for host
 
 | Version branch | Status |
 |---|---|
-| Latest stable (released within the last 60 days) | ✅ Receives security patches |
-| Older releases | ⚠️ Best-effort — please upgrade to the latest stable |
-| Beta / pre-release builds | ✅ Investigated, but expect rapid iteration |
+| Latest stable (released within the last 60 days) | Receives security patches |
+| Older releases | Best-effort — please upgrade to the latest stable |
+| Beta / pre-release builds | Investigated, but expect rapid iteration |
 
 The current stable version is shown in the panel footer and at <https://panelica.com/changelog>.
 
@@ -18,7 +18,7 @@ The current stable version is shown in the panel footer and at <https://panelica
 
 ### Preferred channel
 
-📧 **Email:** [security@panelica.com](mailto:security@panelica.com)
+**Email:** [security@panelica.com](mailto:security@panelica.com)
 
 Please include:
 

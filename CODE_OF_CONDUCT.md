@@ -31,7 +31,7 @@ This Code of Conduct applies to:
 
 If you see a problem, or experience one, contact us:
 
-📧 **conduct@panelica.com**
+**Email:** [conduct@panelica.com](mailto:conduct@panelica.com)
 
 Reports are read by the Panelica team and treated confidentially. We won't share your identity with the person reported without your consent unless required by law.
 

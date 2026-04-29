@@ -1,4 +1,4 @@
-name: 🐛 Bug report
+name: Bug report
 description: Something doesn't work the way it should? File a bug here.
 title: "[Bug] "
 labels: ["bug", "needs-triage"]
@@ -71,10 +71,10 @@ body:
     attributes:
       label: How serious is it?
       options:
-        - "🟢 Minor — annoying but I have a workaround"
-        - "🟡 Moderate — feature partly broken, blocks specific tasks"
-        - "🟠 Major — feature broken, no workaround"
-        - "🔴 Critical — data loss / outage / security-adjacent"
+        - "Minor — annoying but I have a workaround"
+        - "Moderate — feature partly broken, blocks specific tasks"
+        - "Major — feature broken, no workaround"
+        - "Critical — data loss / outage / security-adjacent"
     validations:
       required: true
 

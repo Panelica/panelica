@@ -1,4 +1,4 @@
-name: 💡 Feature request
+name: Feature request
 description: Suggest a new feature or an improvement to an existing one.
 title: "[Feature] "
 labels: ["enhancement", "needs-triage"]
@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing an idea. We read every request and use 👍 reactions to gauge demand.
+        Thanks for sharing an idea. We read every request and use thumbs-up reactions to gauge demand.
 
         - **Search first** — your idea may already be on file.
         - **One idea per issue** — splitting big proposals helps us discuss them properly.

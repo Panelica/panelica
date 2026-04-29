@@ -2,6 +2,14 @@
 
 Self-hosted server control panel — built for hosting providers, agencies and developers running real production workloads.
 
+[![Website](https://img.shields.io/badge/website-panelica.com-405189?style=flat-square&labelColor=1a1d21)](https://panelica.com)
+[![Documentation](https://img.shields.io/badge/docs-read-3577f1?style=flat-square&labelColor=1a1d21)](https://panelica.com/docs)
+[![Changelog](https://img.shields.io/badge/changelog-latest-0ab39c?style=flat-square&labelColor=1a1d21)](https://panelica.com/changelog)
+[![Forum](https://img.shields.io/badge/forum-community-f7b84b?style=flat-square&labelColor=1a1d21)](https://forum.panelica.com)
+[![Free trial](https://img.shields.io/badge/free%20trial-start-0ab39c?style=flat-square&labelColor=1a1d21)](https://panelica.com/free-trial)
+[![License](https://img.shields.io/badge/license-Proprietary-405189?style=flat-square&labelColor=1a1d21)](https://panelica.com/terms)
+[![Companion: PNLCS](https://img.shields.io/badge/companion-PNLCS%20(open%20source)-3577f1?style=flat-square&labelColor=1a1d21)](https://github.com/Panelica/pnlcs)
+
 > **This repository is the public feedback hub for Panelica.**
 > Panelica is commercial software with a proprietary core. This repo does **not** contain source code — it exists so users, customers and the wider community can report bugs, request features, ask questions and follow what we're working on, in the open.
 
@@ -11,13 +19,13 @@ Self-hosted server control panel — built for hosting providers, agencies and d
 
 | | |
 |---|---|
-| 🌐 Website | <https://panelica.com> |
-| 📚 Documentation | <https://panelica.com/docs> |
-| 📝 Changelog | <https://panelica.com/changelog> |
-| 💬 Community forum | <https://forum.panelica.com> |
-| 💼 Pricing & plans | <https://panelica.com/pricing> |
-| 🆓 Free trial | <https://panelica.com/free-trial> |
-| 🧾 Open-source billing companion (PNLCS) | <https://github.com/Panelica/pnlcs> |
+| Website | <https://panelica.com> |
+| Documentation | <https://panelica.com/docs> |
+| Changelog | <https://panelica.com/changelog> |
+| Community forum | <https://forum.panelica.com> |
+| Pricing & plans | <https://panelica.com/pricing> |
+| Free trial | <https://panelica.com/free-trial> |
+| Open-source billing companion (PNLCS) | <https://github.com/Panelica/pnlcs> |
 
 ---
 
@@ -53,7 +61,7 @@ Use the right channel — it makes triage faster and gets you a better answer.
 | **Report a security vulnerability** | **DO NOT open a public issue** — see [SECURITY.md](./SECURITY.md) |
 | **Get paid / account / billing support** | <https://panelica.com/contact> or your customer portal |
 
-> ⚠️ **Security disclosures stay private.** If you've found a vulnerability, follow [SECURITY.md](./SECURITY.md) — never open a public issue or discussion for it.
+> **Security disclosures stay private.** If you've found a vulnerability, follow [SECURITY.md](./SECURITY.md) — never open a public issue or discussion for it.
 
 ---
 
